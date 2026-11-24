@@ -1,4 +1,4 @@
-# Plano de Curso Completo — Agentic em 3 Trilhas
+# Plano de Curso Completo â€” Agentic em 3 Trilhas
 
 ## 1. Analise do conteudo atual do projeto
 
@@ -73,7 +73,7 @@ Essa divisao aproveita o material atual nas trilhas 1 e 3 e cria uma trilha 2 ma
 
 ## 3. Estrutura detalhada das trilhas
 
-## Trilha 1 — Fundamentos Agentic
+## Trilha 1 â€” Fundamentos Agentic
 
 ### Objetivo
 
@@ -131,7 +131,7 @@ Dar base conceitual e tecnica minima para quem ainda esta saindo de chatbot e au
 - WAT
 - exemplo de newsletter
 
-## Trilha 2 — Construcao e Operacao de Sistemas Agentic
+## Trilha 2 â€” Construcao e Operacao de Sistemas Agentic
 
 ### Objetivo
 
@@ -192,7 +192,7 @@ Ensinar como desenhar, construir, testar e operar sistemas agentic de verdade.
 - confirmacoes humanas
 - compliance basico
 - isolamento de dados nao confiaveis
-- prompt injection e uso de saídas estruturadas
+- prompt injection e uso de saÃ­das estruturadas
 
 #### Modulo 7. Deploy e operacao
 
@@ -227,7 +227,7 @@ Cada modulo deve terminar com um artefato de engenharia observavel:
 - log ou trace analisado
 - mini projeto executavel
 
-## Trilha 3 — Aplicacao de Mercado, Consultoria e Produtos
+## Trilha 3 â€” Aplicacao de Mercado, Consultoria e Produtos
 
 ### Objetivo
 
@@ -452,4 +452,4 @@ Se a ideia for transformar isso em produto educacional agora, a sequencia mais e
 3. mapear o conteudo atual para cada modulo
 4. listar as aulas novas necessarias
 5. criar o `index.html` do curso e os `index.html` de cada trilha
-6. produzir os modulos em HTML no formato INEMA.CLUB
+6. produzir os modulos em HTML no formato ARCKHÉ AI
