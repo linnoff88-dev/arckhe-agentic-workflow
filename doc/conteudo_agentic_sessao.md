@@ -1,11 +1,11 @@
 
-# Compilação de Conteúdo — Agentic Workflows
+# Compilaçêo de Conteúdo — Agentic Workflows
 
-Este documento reúne todos os conteúdos explicativos produzidos nesta sessão sobre **Agentic AI, Workflows Agentic, Automação Tradicional e Chatbots**.
+Este documento reúne todos os conteúdos explicativos produzidos nesta sessêo sobre **Agentic AI, Workflows Agentic, Automaçêo Tradicional e Chatbots**.
 
 ---
 
-# O que são Workflows Agentic
+# O que sêo Workflows Agentic
 
 Workflows agentic representam uma nova forma de construir automações utilizando inteligência artificial.
 
@@ -19,11 +19,11 @@ Um sistema agentic pode:
 - executar várias etapas
 - gerar um resultado final
 
-Ou seja, ele funciona mais como **um assistente que realiza um trabalho inteiro**, não apenas como um chatbot.
+Ou seja, ele funciona mais como **um assistente que realiza um trabalho inteiro**, nêo apenas como um chatbot.
 
 ---
 
-# Diferença entre Chatbot, Automação Tradicional e Agentic
+# Diferença entre Chatbot, Automaçêo Tradicional e Agentic
 
 ## Chatbot
 
@@ -43,7 +43,7 @@ O chatbot apenas gera o texto.
 
 ---
 
-## Automação Tradicional
+## Automaçêo Tradicional
 
 Características:
 
@@ -90,23 +90,23 @@ O sistema pode:
 
 # Resumo Comparativo
 
-| Tipo | Função |
+| Tipo | Funçêo |
 |-----|------|
 | Chatbot | responde perguntas |
-| Automação | executa fluxo fixo |
+| Automaçêo | executa fluxo fixo |
 | Agentic | decide e executa tarefas completas |
 
 ---
 
-# Por que Workflows Agentic estão crescendo
+# Por que Workflows Agentic estêo crescendo
 
 Alguns fatores explicam o crescimento:
 
 - LLMs mais confiáveis
 - maior capacidade de raciocínio
-- ferramentas de integração mais simples
+- ferramentas de integraçêo mais simples
 - infraestrutura moderna de deploy
-- ferramentas acessíveis para construção
+- ferramentas acessíveis para construçêo
 
 Isso permite criar sistemas mais complexos com menos esforço técnico.
 
@@ -140,7 +140,7 @@ Ferramentas que executam ações específicas:
 
 # Exemplo de Workflow Agentic
 
-Automação de newsletter.
+Automaçêo de newsletter.
 
 Etapas:
 
@@ -183,7 +183,7 @@ Isso permite gerar conteúdos consistentes com a identidade visual.
 
 # Componentes do Sistema
 
-Após planejamento normalmente são criados:
+Após planejamento normalmente sêo criados:
 
 ## Configurações
 
@@ -194,7 +194,7 @@ Arquivos com padrões de estilo e parâmetros.
 Exemplos:
 
 - pesquisa
-- geração de imagens
+- geraçêo de imagens
 - montagem de HTML
 - envio de email
 - registro em banco de dados
@@ -221,8 +221,8 @@ Isso protege:
 
 Durante testes podem surgir problemas como:
 
-- erros de integração
-- falhas de formatação
+- erros de integraçêo
+- falhas de formataçêo
 - endpoints incorretos
 
 O sistema pode ser ajustado iterativamente.
@@ -244,7 +244,7 @@ Com mais execuções é possível:
 
 # Deploy
 
-Após validação o sistema pode rodar automaticamente.
+Após validaçêo o sistema pode rodar automaticamente.
 
 Exemplos:
 
@@ -256,13 +256,13 @@ Exemplos:
 
 # Skills
 
-Skills são conjuntos de instruções reutilizáveis.
+Skills sêo conjuntos de instruções reutilizáveis.
 
 Exemplos:
 
 - design de layout
-- geração de gráficos
-- estruturação de conteúdo
+- geraçêo de gráficos
+- estruturaçêo de conteúdo
 
 Isso permite reutilizar conhecimento em vários projetos.
 
@@ -276,8 +276,8 @@ Algumas habilidades importantes:
 - raciocínio lógico
 - capacidade de estruturar fluxos
 - entendimento de APIs e integrações
-- curiosidade e experimentação
-- comunicação com negócios
+- curiosidade e experimentaçêo
+- comunicaçêo com negócios
 
 ---
 
@@ -292,24 +292,24 @@ Fluxo prático:
 5. testar sistema
 6. corrigir erros
 7. melhorar processo
-8. automatizar execução
+8. automatizar execuçêo
 
 ---
 
 # Exemplos de Processos Automatizáveis
 
-- geração de newsletters
+- geraçêo de newsletters
 - relatórios automáticos
 - atendimento a leads
 - análise de concorrência
-- criação de conteúdo
-- organização de dados
+- criaçêo de conteúdo
+- organizaçêo de dados
 
 ---
 
 # Como Gerar Valor
 
-O maior valor não está em criar tecnologia impressionante.
+O maior valor nêo está em criar tecnologia impressionante.
 
 O valor está em resolver problemas reais:
 
@@ -324,11 +324,11 @@ O valor está em resolver problemas reais:
 
 Uma empresa pode ser comparada a um encanamento.
 
-Se há um entupimento, aumentar o fluxo não resolve.
+Se há um entupimento, aumentar o fluxo nêo resolve.
 
 Primeiro é preciso remover o gargalo.
 
-Automação inteligente resolve esses pontos.
+Automaçêo inteligente resolve esses pontos.
 
 ---
 
@@ -338,22 +338,22 @@ Muitos profissionais cobram pelo valor gerado.
 
 Exemplo:
 
-Se uma automação economiza $10.000 por mês para a empresa,
+Se uma automaçêo economiza $10.000 por mês para a empresa,
 um projeto de $5.000 pode ser extremamente vantajoso.
 
 ---
 
 # Caminho Profissional
 
-Evolução comum:
+Evoluçêo comum:
 
 freelancer → consultor → parceiro estratégico
 
 ---
 
-# Conclusão
+# Conclusêo
 
-Workflows agentic representam uma nova geração de automações.
+Workflows agentic representam uma nova geraçêo de automações.
 
 Eles combinam:
 
