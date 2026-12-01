@@ -452,4 +452,4 @@ Se a ideia for transformar isso em produto educacional agora, a sequencia mais e
 3. mapear o conteudo atual para cada modulo
 4. listar as aulas novas necessarias
 5. criar o `index.html` do curso e os `index.html` de cada trilha
-6. produzir os modulos em HTML no formato INEMA.CLUB
+6. produzir os modulos em HTML no formato ARCKHÉ
