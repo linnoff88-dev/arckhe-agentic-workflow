@@ -1,7 +1,7 @@
 
 # Workflows Agentic: Guia Completo
 
-## Introduçêo
+## Introdução
 
 Workflows agentic representam uma nova forma de construir automações utilizando inteligência artificial.
 Em vez de programar cada etapa manualmente, um agente de IA recebe um objetivo e executa várias tarefas
@@ -9,14 +9,14 @@ utilizando ferramentas e lógica para alcançar o resultado.
 
 ---
 
-## Diferença entre Chatbot, Automaçêo Tradicional e Agentic
+## Diferença entre Chatbot, Automação Tradicional e Agentic
 
 ### Chatbot
 - Responde perguntas
 - Gera texto ou código
 - Depende do usuário para cada passo
 
-### Automaçêo Tradicional
+### Automação Tradicional
 - Fluxo fixo
 - Cada passo é mapeado manualmente
 - Quebra quando algo inesperado acontece
@@ -29,12 +29,12 @@ utilizando ferramentas e lógica para alcançar o resultado.
 
 ---
 
-## Por que Workflows Agentic estêo crescendo
+## Por que Workflows Agentic estão crescendo
 
 - LLMs mais confiáveis
 - Melhor capacidade de raciocínio
 - Infraestrutura moderna para deploy
-- Ferramentas que facilitam criaçêo sem código complexo
+- Ferramentas que facilitam criação sem código complexo
 
 ---
 
@@ -47,7 +47,7 @@ A inteligência que interpreta instruções e decide como executar tarefas.
 Processos descritos em linguagem natural que definem como executar tarefas.
 
 ### Tools
-Ferramentas que executam funções específicas (pesquisa, envio de email, geraçêo de imagens etc.).
+Ferramentas que executam funções específicas (pesquisa, envio de email, geração de imagens etc.).
 
 Framework comum: **WAT (Workflows, Agent, Tools)**
 
@@ -55,7 +55,7 @@ Framework comum: **WAT (Workflows, Agent, Tools)**
 
 ## Exemplo de workflow agentic
 
-Automaçêo de newsletter:
+Automação de newsletter:
 
 1. Pesquisar um tema
 2. Estruturar conteúdo
@@ -72,7 +72,7 @@ Antes de construir o workflow é importante definir:
 - Fonte de dados
 - Ferramentas utilizadas
 - Formato final da entrega
-- Fluxo de execuçêo
+- Fluxo de execução
 
 ---
 
@@ -95,13 +95,13 @@ Após construir o workflow:
 - melhorar ferramentas
 - refinar processos
 
-Sistemas agentic melhoram com iteraçêo.
+Sistemas agentic melhoram com iteração.
 
 ---
 
 ## Deploy
 
-Após validaçêo o sistema pode ser executado automaticamente:
+Após validação o sistema pode ser executado automaticamente:
 
 - diariamente
 - semanalmente
@@ -111,18 +111,18 @@ Após validaçêo o sistema pode ser executado automaticamente:
 
 ## Skills
 
-Skills sêo conjuntos de instruções reutilizáveis que melhoram a capacidade do agente.
+Skills são conjuntos de instruções reutilizáveis que melhoram a capacidade do agente.
 
 Exemplos:
 - design de interface
-- geraçêo de gráficos
-- estruturaçêo de textos
+- geração de gráficos
+- estruturação de textos
 
 ---
 
 ## Como gerar valor com agentic
 
-O maior valor nêo está em construir demos impressionantes, mas em resolver problemas reais:
+O maior valor não está em construir demos impressionantes, mas em resolver problemas reais:
 
 - perda de leads
 - processos manuais
@@ -135,11 +135,11 @@ O maior valor nêo está em construir demos impressionantes, mas em resolver pro
 
 Uma empresa pode ser comparada a um sistema de encanamento.
 
-Se houver um entupimento, aumentar o fluxo nêo resolve.
+Se houver um entupimento, aumentar o fluxo não resolve.
 
 Primeiro é preciso remover o gargalo.
 
-Automaçêo inteligente resolve esses pontos críticos.
+Automação inteligente resolve esses pontos críticos.
 
 ---
 
@@ -148,22 +148,22 @@ Automaçêo inteligente resolve esses pontos críticos.
 Em vez de cobrar por hora, muitos profissionais cobram pelo valor gerado.
 
 Exemplo:
-Se uma automaçêo economiza $10.000/mês para uma empresa,
+Se uma automação economiza $10.000/mês para uma empresa,
 um projeto de $5.000 pode ser extremamente vantajoso.
 
 ---
 
 ## Caminho profissional
 
-Evoluçêo comum:
+Evolução comum:
 
 freelancer → consultor → parceiro estratégico
 
 ---
 
-## Conclusêo
+## Conclusão
 
-Workflows agentic representam uma nova geraçêo de automações baseadas em IA.
+Workflows agentic representam uma nova geração de automações baseadas em IA.
 
 Eles combinam:
 
